@@ -1,1 +1,1 @@
-📊 Retail Sales Analytics Dashboard built in Excel to analyze sales, orders, customer demographics, order status, sales channels, and top-performing states.
+**Retail Sales Analytics** — An end-to-end data analysis project exploring sales performance, customer behavior, product trends, and key business insights using real-world retail data.
