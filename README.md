@@ -123,3 +123,4 @@ This project strengthened my practical skills in Excel-based data analytics and 
 **Tool:** Microsoft Excel
 
 **Focus:** Retail Sales Analysis & Business Intelligence
+<img width="1457" height="586" alt="image" src="https://github.com/user-attachments/assets/650c3b25-1824-4a59-966b-04c14f27b4c9" />
